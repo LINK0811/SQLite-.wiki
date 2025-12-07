@@ -1,4 +1,4 @@
-1.실행 화면
+# 1.실행 화면
 
 <img width="981" height="513" alt="sq1" src="https://github.com/user-attachments/assets/62bffaa1-b20c-4e51-a2f8-5648d075a0fc" />
 
@@ -13,3 +13,6 @@
 ***
 
 <img width="980" height="506" alt="sq4" src="https://github.com/user-attachments/assets/07ca1e6c-f170-4422-9fe7-0f306b833e88" />
+
+# 실습 소감
+
