@@ -15,4 +15,4 @@
 <img width="980" height="506" alt="sq4" src="https://github.com/user-attachments/assets/07ca1e6c-f170-4422-9fe7-0f306b833e88" />
 
 # 실습 소감
-
+SQLite를 통해  CREATE, INSERT, SELECT 같은 명령어를 실행하며 데이터베이스의 동작 원리를 이해했고 기본 동작 원리를 더욱 명확히 알게 되어서 매우 유익한 실습이였다.
